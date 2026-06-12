@@ -1,0 +1,128 @@
+:root {
+  --primary-color: #8d5b4c; /* Warna cokelat hangat khas kayu / rumah nenek */
+  --secondary-color: #f8f1eb; /* Warna krem lembut penyejuk mata */
+  --dark-color: #3e2723; /* Cokelat tua buat teks utama */
+  --accent-color: #e29578; /* Terrakota segar buat tombol/aksen */
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #faf6f0;
+  color: var(--dark-color);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.font-serif {
+  font-family: "Playfair Display", serif;
+}
+
+/* Navbar Styling */
+.navbar {
+  background-color: #ffffff;
+  box-shadow: 0 4px 15px rgba(141, 91, 76, 0.08);
+  padding: 15px 0;
+  transition: all 0.3s ease;
+}
+
+.navbar-brand {
+  font-family: "Playfair Display", serif;
+  font-weight: 700;
+  color: var(--primary-color) !important;
+  font-size: 1.5rem;
+  letter-spacing: 0.5px;
+}
+
+.nav-link {
+  font-weight: 500;
+  color: var(--dark-color) !important;
+  padding: 8px 16px !important;
+  border-radius: 20px;
+  transition: all 0.2s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #ffffff !important;
+  background-color: var(--primary-color);
+}
+
+/* Tombol WhatsApp Hubungi Kami di Navbar */
+.btn-contact-nav {
+  background-color: #25d366; /* Warna khas WhatsApp */
+  color: #ffffff !important;
+  font-weight: 600;
+  border-radius: 30px;
+  padding: 8px 20px !important;
+  box-shadow: 0 4px 10px rgba(37, 211, 102, 0.2);
+  transition: all 0.3s ease;
+}
+
+.btn-contact-nav:hover {
+  background-color: #20ba56;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(37, 211, 102, 0.3);
+  color: #ffffff !important;
+}
+
+.hover-link {
+  transition: color 0.2s ease;
+}
+.hover-link:hover {
+  color: var(--accent-color) !important;
+  text-decoration: underline !important;
+}
+
+/* Footer Sticky push */
+
+/* ===== RESPONSIF FIXES ===== */
+/* Semua gambar max 100% width biar gak overflow di mobile */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Card produk responsif */
+.product-card {
+  transition:
+    transform 0.3s,
+    box-shadow 0.3s;
+}
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(141, 91, 76, 0.15) !important;
+}
+
+/* Input custom buat section lacak (dark bg) */
+.track-input::placeholder {
+  color: rgba(255, 255, 255, 0.4) !important;
+}
+.track-input:focus {
+  background: rgba(255, 255, 255, 0.18) !important;
+  color: #fff !important;
+  box-shadow: 0 0 0 3px rgba(244, 198, 127, 0.25) !important;
+  border-color: transparent !important;
+}
+
+/* Navbar mobile — item lebih compact */
+@media (max-width: 991px) {
+  .nav-link {
+    padding: 8px 12px !important;
+    font-size: 0.9rem;
+  }
+  .btn-contact-nav {
+    display: inline-block;
+    margin-top: 4px;
+  }
+}
+
+/* Section hero min-height lebih kecil di mobile */
+@media (max-width: 575px) {
+  .hero-section {
+    min-height: 50vh !important;
+  }
+}
+.content-wrapper {
+  flex: 1;
+}
