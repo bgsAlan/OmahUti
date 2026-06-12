@@ -2,6 +2,7 @@
 
 
 ob_start();
+require '../config/koneksi.php';
 $page_title = 'Edit Produk';
 
 // Ambil ID dari URL, wajib ada & harus integer

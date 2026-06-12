@@ -1,6 +1,6 @@
 <?php
 
-
+require '../config/koneksi.php';
 ob_start();
 $page_title = 'Tambah Produk Baru';
 
